@@ -1,3 +1,6 @@
+
+#Q1:SIMPLE CALCULATOR
+
 def add(a, b):
     return a + b
 
